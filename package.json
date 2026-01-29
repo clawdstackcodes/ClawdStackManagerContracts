@@ -1,0 +1,19 @@
+{
+  "name": "clawdstack",
+  "version": "1.0.0",
+  "description": "DeFi yield farming on the Base blockchain using the Morpho protocol",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "chai": "^4.5.0",
+    "ethers": "^6.16.0",
+    "hardhat": "^2.28.4"
+  }
+}
